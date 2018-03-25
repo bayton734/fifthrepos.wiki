@@ -1,6 +1,7 @@
-### fifthrepos – Banking Application
+<big>'''fifthrepos – Banking Application'''</big>
 
 Use the initial banking application project code for further development. The project needs to develop the code to include money transfer between the cheque and investment account involve charges. Use the branching feature in Git so that the development can be branched (in parallel) for **feat_cheque1** and **feat_investment1** be carried by two developers.
+
 
 {| class="fifthrepos_table"
 |-
@@ -13,14 +14,14 @@ Use the initial banking application project code for further development. The pr
 | 
 |-
 | 
-| Develop feat_cheque1
-| Develop feat_investment1
+| Develop '''feat_cheque1'''
+| Develop '''feat_investment1'''
 |-
 | 
 | Merge code to master
 | Merge code to master after Bayton has done the merging.
 |-
 |
-| Develop wiki page (fifthrepos - Banking Application)
-| Develop wiki page (member Table and summary)
+| Develop wiki page ('''fifthrepos - Banking Application''')
+| Develop wiki page ('''member Table and summary''')
 |}
